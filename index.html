@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Q4 Drill 1</title>
+     <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('https://i.pinimg.com/736x/16/52/dd/1652dd3526027feb02acf4583bc60993.jpg');
+            background-size: cover;
+            text-align: center;
+            margin-top: 100px;
+            
+        }
+
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+
+        input {
+            padding: 10px;
+            width: 250px;
+            border: 2px solid #3498db;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #2ecc71;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin-left: 10px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #2980b9;
+        }
+    </style>
+
+</head>
+<body>
+    <h1>Electricity Consumption Classifier</h1>
+    <input type="text" id="CC" placeholder="type here...">
+    
+    <button onclick="checkCC()">Check</button>
+    
+    <script>
+        function checkCC(){
+            var CC = Number(document.getElementById("CC").value);
+
+            if(isNaN(CC) || CC < 0){
+                alert("Please put a valid number");
+            }
+            else if(CC <= 100){ 
+                alert("Lifeline Consumer");
+            }
+            else if(CC <= 200){
+                alert("Low Consumption");
+            }
+            else if(CC <= 300){
+                alert("Average Consumption");
+            }
+            else if(CC <= 500){
+                alert("High Consumption");
+            }
+            else{
+                alert("Very High Consumption");
+            }
+        }
+    </script>
+    
+</body>
+</html>
